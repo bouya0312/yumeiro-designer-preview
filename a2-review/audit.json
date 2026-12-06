@@ -1,0 +1,16 @@
+{
+  "prototype": {
+    "processed": 0,
+    "sameArtwork": true,
+    "sameMask": true
+  },
+  "artwork_changed_pixels": 1891,
+  "game_changed_pixels": {
+    "bottom-1-original": 1846,
+    "bottom-1-check": 1846,
+    "bottom-2-original": 1846,
+    "bottom-2-check": 1846
+  },
+  "mask_unchanged": true,
+  "base_unchanged": true
+}
