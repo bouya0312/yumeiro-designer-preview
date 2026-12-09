@@ -1,6 +1,6 @@
 
 window.addEventListener("error",e=>{document.getElementById("status").textContent="実行エラー："+e.message});window.addEventListener("unhandledrejection",e=>{document.getElementById("status").textContent="処理エラー："+String(e.reason)});
-const batchAssetVersions={"layers/acc_01_left.png":"a3490bddb350","layers/acc_01_left_tintmask.png":"d83a235f782a","layers/acc_01_right.png":"ba89f3a5adb0","layers/acc_01_right_tintmask.png":"d9fbfdeed4f2","layers/b03_front.png":"5ae3b142ea75","layers/b03_front_tintmask.png":"5e3a69a3dbcd","layers/bangs.png":"f98df10386e7","layers/base.png":"484e7b388a23","layers/bottom_01_art.png":"55f95e181040","layers/bottom_01_art_tintmask.png":"9b20a34053c2","layers/bottom_02_art.png":"a1a392bed7d5","layers/bottom_02_art_tintmask.png":"a9a53001106f","layers/bow_left.png":"23c0b338d3ca","layers/bow_right.png":"5eeabdeecbbb","layers/charm_left.png":"cd8b23564b7d","layers/charm_right.png":"2278388ce8e5","layers/d02_front.png":"b3ec53582a61","layers/d02_front_tintmask.png":"2da81fde5b44","layers/dress_01_art.png":"775495a8e6a3","layers/dress_01_art_tintmask.png":"354f1e5c715d","layers/dress_01_rear.png":"44a35326f4ef","layers/lock_left.png":"38214503fb3e","layers/lock_right.png":"69f275bff4c7","layers/shoes_01_left.png":"a21749f25b8b","layers/shoes_01_left_tintmask.png":"ac788165ed69","layers/shoes_01_right.png":"a22c4492d2c9","layers/shoes_01_right_tintmask.png":"8a4187cfe7b3","layers/shoes_02_left.png":"4eb43a0db7ab","layers/shoes_02_left_tintmask.png":"b7cc2b8fd380","layers/shoes_02_right.png":"ff189470f56e","layers/shoes_02_right_tintmask.png":"540dafe64215","layers/t03_front.png":"6cb9b29cb080","layers/t03_front_tintmask.png":"d4323356b597","layers/tail_left.png":"529dd2cbc040","layers/tail_right.png":"2e6ffcb8df44","layers/top_01_art.png":"593f74ca4d69","layers/top_01_art_tintmask.png":"c29965ae70f9","layers/top_02_art.png":"07bccb553855","layers/top_02_art_tintmask.png":"297cea7e9da1","thumbnails/bottom0.png":"33abb650e549","thumbnails/bottom1.png":"7384dd449c3f","thumbnails/bottom2.png":"07d0441cf099","thumbnails/dress0.png":"94043b974d93","thumbnails/dress1.png":"28fbf3df262f","thumbnails/hair0.png":"019ac4d39831","thumbnails/shoes0.png":"0cd5f8bf9664","thumbnails/shoes1.png":"ea3239852f66","thumbnails/top0.png":"ec41187f4b73","thumbnails/top1.png":"6c5d3600e0bb","thumbnails/top2.png":"6487ff76e25f","thumbnails/wrist0.png":"a0a5ffc3f274"};
+const batchAssetVersions={"layers/acc_01_left.png":"a3490bddb350","layers/acc_01_left_tintmask.png":"d83a235f782a","layers/acc_01_right.png":"ba89f3a5adb0","layers/acc_01_right_tintmask.png":"d9fbfdeed4f2","layers/b03_front.png":"5ae3b142ea75","layers/b03_front_tintmask.png":"5e3a69a3dbcd","layers/b04_front.png":"35f1c64a44e2","layers/b04_front_tintmask.png":"bb4309676370","layers/bangs.png":"f98df10386e7","layers/base.png":"484e7b388a23","layers/bottom_01_art.png":"55f95e181040","layers/bottom_01_art_tintmask.png":"9b20a34053c2","layers/bottom_02_art.png":"a1a392bed7d5","layers/bottom_02_art_tintmask.png":"a9a53001106f","layers/bow_left.png":"23c0b338d3ca","layers/bow_right.png":"5eeabdeecbbb","layers/charm_left.png":"cd8b23564b7d","layers/charm_right.png":"2278388ce8e5","layers/d02_front.png":"b3ec53582a61","layers/d02_front_tintmask.png":"2da81fde5b44","layers/d03_front.png":"0f22f86dc210","layers/d03_front_tintmask.png":"b40faae71a2f","layers/dress_01_art.png":"775495a8e6a3","layers/dress_01_art_tintmask.png":"354f1e5c715d","layers/dress_01_rear.png":"44a35326f4ef","layers/lock_left.png":"38214503fb3e","layers/lock_right.png":"69f275bff4c7","layers/shoes_01_left.png":"a21749f25b8b","layers/shoes_01_left_tintmask.png":"ac788165ed69","layers/shoes_01_right.png":"a22c4492d2c9","layers/shoes_01_right_tintmask.png":"8a4187cfe7b3","layers/shoes_02_left.png":"4eb43a0db7ab","layers/shoes_02_left_tintmask.png":"b7cc2b8fd380","layers/shoes_02_right.png":"ff189470f56e","layers/shoes_02_right_tintmask.png":"540dafe64215","layers/t03_front.png":"6cb9b29cb080","layers/t03_front_tintmask.png":"d4323356b597","layers/t04_front.png":"4c23e111aeb5","layers/t04_front_tintmask.png":"2b4f7f21fc86","layers/tail_left.png":"529dd2cbc040","layers/tail_right.png":"2e6ffcb8df44","layers/top_01_art.png":"593f74ca4d69","layers/top_01_art_tintmask.png":"c29965ae70f9","layers/top_02_art.png":"07bccb553855","layers/top_02_art_tintmask.png":"297cea7e9da1","thumbnails/bottom0.png":"33abb650e549","thumbnails/bottom1.png":"7384dd449c3f","thumbnails/bottom2.png":"07d0441cf099","thumbnails/bottom3.png":"e40907bcd187","thumbnails/dress0.png":"94043b974d93","thumbnails/dress1.png":"28fbf3df262f","thumbnails/dress2.png":"90ebc2a99cf9","thumbnails/hair0.png":"019ac4d39831","thumbnails/shoes0.png":"0cd5f8bf9664","thumbnails/shoes1.png":"ea3239852f66","thumbnails/top0.png":"ec41187f4b73","thumbnails/top1.png":"6c5d3600e0bb","thumbnails/top2.png":"6487ff76e25f","thumbnails/top3.png":"5e89668e5ee7","thumbnails/wrist0.png":"a0a5ffc3f274"};
 const colors=['#ed85ba','#b198f2','#69cde8','#78d5a4','#f6c84f','#ff9b65','#dc526a','#f7f7f7','#7184dd'];const patterns=['なし','みずたま','ハート','ほし','しま','チェック'];const key='mira-dev-v120';const clothingCatalog = {
   "schema": 1,
   "slots": [
@@ -145,6 +145,21 @@ const colors=['#ed85ba','#b198f2','#69cde8','#78d5a4','#f6c84f','#ff9b65','#dc52
             "tint": true
           }
         ]
+      },
+      {
+        "id": "T04",
+        "label": "マジカルアイドルトップス",
+        "layers": [
+          {
+            "role": "front",
+            "art": "t04_front.png",
+            "origin": [
+              315,
+              445
+            ],
+            "tint": true
+          }
+        ]
       }
     ],
     "bottom": [
@@ -188,6 +203,21 @@ const colors=['#ed85ba','#b198f2','#69cde8','#78d5a4','#f6c84f','#ff9b65','#dc52
             "origin": [
               280,
               830
+            ],
+            "tint": true
+          }
+        ]
+      },
+      {
+        "id": "B04",
+        "label": "スターティアードスカート",
+        "layers": [
+          {
+            "role": "front",
+            "art": "b04_front.png",
+            "origin": [
+              270,
+              834
             ],
             "tint": true
           }
@@ -354,9 +384,39 @@ const colors=['#ed85ba','#b198f2','#69cde8','#78d5a4','#f6c84f','#ff9b65','#dc52
             "tint": true
           }
         ]
+      },
+      {
+        "id": "D03",
+        "label": "フラワーサンシャインワンピース",
+        "layers": [
+          {
+            "role": "front",
+            "art": "d03_front.png",
+            "origin": [
+              250,
+              445
+            ],
+            "tint": true
+          }
+        ]
       }
     ]
-  }
+  },
+  "coordinates": [
+    {
+      "label": "マジカルアイドルコーデ",
+      "items": {
+        "top": "T04",
+        "bottom": "B04"
+      }
+    },
+    {
+      "label": "フラワーサンシャインコーデ",
+      "items": {
+        "dress": "D03"
+      }
+    }
+  ]
 };
 function buildCatalog(config){
  const groups={},variants={},positions={},closetLabels={},tintLayers=new Set(),allLayers=[],order=[],slotMap={},ids=new Set(),files=new Set();
@@ -417,12 +477,23 @@ function read(){let raw=localStorage.getItem(key);if(!raw)return null;return dec
     document.querySelector('#preview').hidden=true;
 }
 function button(id,label,fn,selected=false){let b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(selected));b.onclick=fn;document.querySelector('#'+id).append(b);return b}function thumbUrl(k){return 'assets/thumbnails/'+k+'.png?v='+(batchAssetVersions["thumbnails/"+k+".png"] ?? ((k==='dress0'||k==='shoes1')?'0.15.0-d01.5':'0.15.0'))}state=fresh();
-function closet(){let s=state[active];closetLabels[active].forEach((label,i)=>{let b=button('designs',label,()=>change({design:i,visible:true}),s.visible&&(s.design||0)===i);b.className='outfit';let im=document.createElement('img');im.src=thumbUrl(active+i);im.alt='';b.prepend(im)});let b=button('designs','はずす',()=>change({visible:false}),!s.visible);b.className='outfit';let x=document.createElement('span');x.className='empty';x.textContent='×';b.prepend(x)}function update(){for(const id of ['parts','visibility','colors','patterns','designs'])document.querySelector('#'+id).replaceChildren();for(const k of Object.keys(groups))button('parts',names[k],()=>{active=k;update()},active===k);for(const k of Object.keys(groups))button('visibility',names[k]+(state[k].visible?' ✓':' ×'),()=>{applyWear(state,k,{visible:!state[k].visible});draw();update()},state[k].visible);closet();let disabled=active==='hair';let b=button('colors','もとの色',()=>change({color:null}),!state[active].color);b.disabled=disabled;for(const c of colors){let b=button('colors',state[active].color===c?'✓':'',()=>change({color:c}),state[active].color===c);b.className='sw';b.style.background=c;b.setAttribute('aria-label','色 '+c);b.disabled=disabled}patterns.forEach((p,i)=>{let b=button('patterns',p,()=>change({pattern:i}),state[active].pattern===i);b.disabled=disabled});document.querySelector('#note').textContent=disabled?'髪飾りは着脱のみ':'着色マスクの範囲だけ色・柄が変わります。'}function change(v){applyWear(state,active,v);draw();update()}function msg(t){document.querySelector('#message').textContent=t}async function init(){let done=0;const status=document.getElementById('status');status.textContent='画像準備中 0/'+allLayers.length;for(const n of allLayers){try{let im=await load(url(n));let [x,y]=positions[n];let a={im,x,y,w:im.width,h:im.height};if(tintLayers.has(n)){let mask=await load(url(n.replace('.png','_tintmask.png')));if(mask.width!==a.w||mask.height!==a.h)throw Error('着色マスクの寸法が一致しません');let t=scratch(a.w,a.h);t.drawImage(im,0,0);a.pixels=t.getImageData(0,0,a.w,a.h).data;t.clearRect(0,0,a.w,a.h);t.drawImage(mask,0,0);let md=t.getImageData(0,0,a.w,a.h).data;a.mask=new Uint8Array(a.w*a.h);for(let i=0;i<a.mask.length;i++)a.mask[i]=md[i*4];t.canvas.width=1;t.canvas.height=1}assets[n]=a;status.textContent='画像準備中 '+(++done)+'/'+allLayers.length;await new Promise(r=>setTimeout(r,0))}catch(e){throw Error(n+'：'+e.message)}}try{state=read()||fresh()}catch(e){}draw();update();document.querySelector('#gate').disabled=false;document.querySelector('#status').textContent='✓ Ver.0.16.0 開発検証版 操作できます'}document.querySelector('#save').onclick=()=>{try{localStorage.setItem(key,JSON.stringify(state));msg('きろくしたよ！')}catch(e){msg('この環境では保存できません')}};document.querySelector('#restore').onclick=()=>{try{let s=read();if(!s){msg('まだきろくがないよ');return}state=s;draw();update();msg('よみこんだよ！')}catch(e){msg('読み込みできません')}};document.querySelector('#reset').onclick=()=>{state=fresh();draw();update();msg('もとにもどしたよ')};const exportDialog=document.querySelector('#exportDialog'),exportImage=document.querySelector('#exportImage'),exportStatus=document.querySelector('#exportStatus'),exportShare=document.querySelector('#exportShare'),exportDownload=document.querySelector('#exportDownload');let exportURL=null,exportFile=null,exportGeneration=0;function clearExport(){exportGeneration++;exportImage.removeAttribute('src');exportImage.hidden=true;exportDownload.removeAttribute('href');exportDownload.hidden=true;exportShare.hidden=true;exportShare.disabled=false;exportFile=null;if(exportURL){URL.revokeObjectURL(exportURL);exportURL=null}}exportDialog.addEventListener('close',clearExport);document.querySelector('#exportClose').onclick=()=>exportDialog.close();document.querySelector('#export').onclick=()=>{clearExport();const generation=exportGeneration;exportStatus.textContent='画像を準備しています…';exportDialog.showModal();try{canvas.toBlob(blob=>{if(generation!==exportGeneration||!exportDialog.open)return;if(!blob||!blob.size){exportStatus.textContent='画像を作成できませんでした。閉じてもう一度お試しください。';return}try{exportURL=URL.createObjectURL(blob);exportDownload.href=exportURL;exportDownload.hidden=false;exportImage.onload=()=>{if(generation===exportGeneration){exportImage.hidden=false;exportStatus.textContent='画像を長押しするか、下のボタンから保存してください。'}};exportImage.onerror=()=>{if(generation===exportGeneration)exportStatus.textContent='画像のプレビューを表示できません。PNGダウンロードをお試しください。'};exportImage.src=exportURL;try{exportFile=new File([blob],'mira-coordinate.png',{type:'image/png'});exportShare.hidden=!(navigator.share&&navigator.canShare&&navigator.canShare({files:[exportFile]}))}catch(e){exportShare.hidden=true}}catch(e){exportStatus.textContent='画像の準備に失敗しました。もう一度お試しください。'}},'image/png')}catch(e){exportStatus.textContent='画像を作成できませんでした。'}};exportShare.onclick=async()=>{if(!exportFile)return;exportShare.disabled=true;try{await navigator.share({files:[exportFile]});if(exportDialog.open)exportStatus.textContent='共有メニューの操作が終了しました。写真やファイルをご確認ください。'}catch(e){if(e.name!=='AbortError'&&exportDialog.open)exportStatus.textContent='共有できませんでした。画像の長押し保存かPNGダウンロードをお試しください。'}finally{exportShare.disabled=false}};for(const [label,color] of [['白','#fff'],['暗色','#382c45'],['水色','#c9e9f4']])button('backgrounds',label,()=>{document.querySelector('#stage').style.background=color;for(const b of document.querySelector('#backgrounds').children)b.setAttribute('aria-pressed',String(b.textContent===label))},label==='白');
+function closet(){let s=state[active];closetLabels[active].forEach((label,i)=>{let b=button('designs',label,()=>change({design:i,visible:true}),s.visible&&(s.design||0)===i);b.className='outfit';let im=document.createElement('img');im.src=thumbUrl(active+i);im.alt='';b.prepend(im)});let b=button('designs','はずす',()=>change({visible:false}),!s.visible);b.className='outfit';let x=document.createElement('span');x.className='empty';x.textContent='×';b.prepend(x)}function update(){for(const id of ['parts','visibility','colors','patterns','designs'])document.querySelector('#'+id).replaceChildren();for(const k of Object.keys(groups))button('parts',names[k],()=>{active=k;update()},active===k);for(const k of Object.keys(groups))button('visibility',names[k]+(state[k].visible?' ✓':' ×'),()=>{applyWear(state,k,{visible:!state[k].visible});draw();update()},state[k].visible);closet();let disabled=active==='hair';let b=button('colors','もとの色',()=>change({color:null}),!state[active].color);b.disabled=disabled;for(const c of colors){let b=button('colors',state[active].color===c?'✓':'',()=>change({color:c}),state[active].color===c);b.className='sw';b.style.background=c;b.setAttribute('aria-label','色 '+c);b.disabled=disabled}patterns.forEach((p,i)=>{let b=button('patterns',p,()=>change({pattern:i}),state[active].pattern===i);b.disabled=disabled});document.querySelector('#note').textContent=disabled?'髪飾りは着脱のみ':'着色マスクの範囲だけ色・柄が変わります。'}function change(v){applyWear(state,active,v);draw();update()}function msg(t){document.querySelector('#message').textContent=t}async function init(){let done=0;const status=document.getElementById('status');status.textContent='画像準備中 0/'+allLayers.length;for(const n of allLayers){try{let im=await load(url(n));let [x,y]=positions[n];let a={im,x,y,w:im.width,h:im.height};if(tintLayers.has(n)){let mask=await load(url(n.replace('.png','_tintmask.png')));if(mask.width!==a.w||mask.height!==a.h)throw Error('着色マスクの寸法が一致しません');let t=scratch(a.w,a.h);t.drawImage(im,0,0);a.pixels=t.getImageData(0,0,a.w,a.h).data;t.clearRect(0,0,a.w,a.h);t.drawImage(mask,0,0);let md=t.getImageData(0,0,a.w,a.h).data;a.mask=new Uint8Array(a.w*a.h);for(let i=0;i<a.mask.length;i++)a.mask[i]=md[i*4];t.canvas.width=1;t.canvas.height=1}assets[n]=a;status.textContent='画像準備中 '+(++done)+'/'+allLayers.length;await new Promise(r=>setTimeout(r,0))}catch(e){throw Error(n+'：'+e.message)}}try{state=read()||fresh()}catch(e){}draw();update();document.querySelector('#gate').disabled=false;document.querySelector('#status').textContent='✓ Ver.0.17.0 操作できます'}document.querySelector('#save').onclick=()=>{try{localStorage.setItem(key,JSON.stringify(state));msg('きろくしたよ！')}catch(e){msg('この環境では保存できません')}};document.querySelector('#restore').onclick=()=>{try{let s=read();if(!s){msg('まだきろくがないよ');return}state=s;draw();update();msg('よみこんだよ！')}catch(e){msg('読み込みできません')}};document.querySelector('#reset').onclick=()=>{state=fresh();draw();update();msg('もとにもどしたよ')};const exportDialog=document.querySelector('#exportDialog'),exportImage=document.querySelector('#exportImage'),exportStatus=document.querySelector('#exportStatus'),exportShare=document.querySelector('#exportShare'),exportDownload=document.querySelector('#exportDownload');let exportURL=null,exportFile=null,exportGeneration=0;function clearExport(){exportGeneration++;exportImage.removeAttribute('src');exportImage.hidden=true;exportDownload.removeAttribute('href');exportDownload.hidden=true;exportShare.hidden=true;exportShare.disabled=false;exportFile=null;if(exportURL){URL.revokeObjectURL(exportURL);exportURL=null}}exportDialog.addEventListener('close',clearExport);document.querySelector('#exportClose').onclick=()=>exportDialog.close();document.querySelector('#export').onclick=()=>{clearExport();const generation=exportGeneration;exportStatus.textContent='画像を準備しています…';exportDialog.showModal();try{canvas.toBlob(blob=>{if(generation!==exportGeneration||!exportDialog.open)return;if(!blob||!blob.size){exportStatus.textContent='画像を作成できませんでした。閉じてもう一度お試しください。';return}try{exportURL=URL.createObjectURL(blob);exportDownload.href=exportURL;exportDownload.hidden=false;exportImage.onload=()=>{if(generation===exportGeneration){exportImage.hidden=false;exportStatus.textContent='画像を長押しするか、下のボタンから保存してください。'}};exportImage.onerror=()=>{if(generation===exportGeneration)exportStatus.textContent='画像のプレビューを表示できません。PNGダウンロードをお試しください。'};exportImage.src=exportURL;try{exportFile=new File([blob],'mira-coordinate.png',{type:'image/png'});exportShare.hidden=!(navigator.share&&navigator.canShare&&navigator.canShare({files:[exportFile]}))}catch(e){exportShare.hidden=true}}catch(e){exportStatus.textContent='画像の準備に失敗しました。もう一度お試しください。'}},'image/png')}catch(e){exportStatus.textContent='画像を作成できませんでした。'}};exportShare.onclick=async()=>{if(!exportFile)return;exportShare.disabled=true;try{await navigator.share({files:[exportFile]});if(exportDialog.open)exportStatus.textContent='共有メニューの操作が終了しました。写真やファイルをご確認ください。'}catch(e){if(e.name!=='AbortError'&&exportDialog.open)exportStatus.textContent='共有できませんでした。画像の長押し保存かPNGダウンロードをお試しください。'}finally{exportShare.disabled=false}};for(const [label,color] of [['白','#fff'],['暗色','#382c45'],['水色','#c9e9f4']])button('backgrounds',label,()=>{document.querySelector('#stage').style.background=color;for(const b of document.querySelector('#backgrounds').children)b.setAttribute('aria-pressed',String(b.textContent===label))},label==='白');
 // Coordinated outfits reuse approved artwork; accessories and saved data remain unchanged.
 const coordinateSets=[{label:'オリジナルコーデ',top:0,bottom:0},{label:'セーラーコーデ',top:1,bottom:1},{label:'ミックスコーデ A',top:0,bottom:1},{label:'ミックスコーデ B',top:1,bottom:0}];function applyCoordinate(s,p){if(Number.isInteger(p.dress)&&s.dress){applyWear(s,'dress',{design:p.dress,visible:true,color:null,pattern:0});if(Number.isInteger(p.shoes))applyWear(s,'shoes',{design:p.shoes,visible:true,color:null,pattern:0})}else{applyWear(s,'top',{design:p.top,visible:true,color:null,pattern:0});applyWear(s,'bottom',{design:p.bottom,visible:true,color:null,pattern:0})}return s}
-for(const [i,d] of dressCatalog.entries())coordinateSets.push({label:d.label+'コーデ',dress:i,shoes:d.shoes});
+const manifestCoordinates=clothingCatalog.coordinates || [];
+for(const [i,d] of dressCatalog.entries()){
+    const id=clothingCatalog.categories.dress[i].id;
+    if(!manifestCoordinates.some(preset=>preset.items.dress===id)){
+        coordinateSets.push({label:d.label+'コーデ',dress:i,shoes:d.shoes});
+    }
+}
 const batchTop=clothingCatalog.categories.top.findIndex(item=>item.id==='T03');
 const batchBottom=clothingCatalog.categories.bottom.findIndex(item=>item.id==='B03');
 if(batchTop>=0&&batchBottom>=0)coordinateSets.push({label:'リボン＆レースコーデ',top:batchTop,bottom:batchBottom});
+for(const preset of manifestCoordinates){
+    const selection=Object.fromEntries(Object.entries(preset.items).map(([category,id])=>
+        [category,clothingCatalog.categories[category].findIndex(item=>item.id===id)]));
+    coordinateSets.push({label:preset.label,...selection});
+}
 for(const p of coordinateSets)button('coordinateSets',p.label,()=>{applyCoordinate(state,p);draw();update();msg(p.label+'にしたよ！')});
 init().catch(e=>{document.querySelector('#status').textContent='読み込み失敗：'+e.message+'。Safariでページを開き直してください。'});
